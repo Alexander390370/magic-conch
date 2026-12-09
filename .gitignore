@@ -1,0 +1,40 @@
+# ───────── 模型文件（166MB，超过 GitHub 单文件上限）─────────
+# 从 ModelScope 下载后放到对应目录，见 README
+MNN-Pocket-0.3B-MNN/
+*.mnn
+*.mnn.weight
+*.mtok
+
+# ───────── 预编译引擎（体积大且可重新编译）─────────
+jniLibs/
+bin/
+*.so
+*.dll
+*.exe
+!scripts/*.bat
+
+# ───────── 构建产物 ─────────
+build/
+.gradle/
+.cxx/
+dist/
+__pycache__/
+*.pyc
+*.spec
+
+# ───────── 运行时临时文件 ─────────
+.prompt.txt
+.runtime_config.json
+.test_prompt*.txt
+*.log
+
+# ───────── APK ─────────
+# 走 Releases 分发，不入库
+*.apk
+
+# ───────── IDE / 系统 ─────────
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
