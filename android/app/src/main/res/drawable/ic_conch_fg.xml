@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 神奇海螺图标：一只粉白相间的螺旋贝壳，居中留出安全边距 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 壳体主体 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 C72,30 82,42 82,56 C82,72 68,82 52,82 C38,82 28,72 28,60 C28,48 38,40 50,40 C60,40 66,46 66,54 C66,62 60,66 54,66 C48,66 44,62 44,57"
+        android:strokeColor="#0D3B4C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+
+    <!-- 螺旋线 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,30 C72,30 82,42 82,56 C82,72 68,82 52,82 C38,82 28,72 28,60 C28,48 38,40 50,40 C60,40 66,46 66,54 C66,62 60,66 54,66 C48,66 44,62 44,57 C44,53 47,50 51,50"
+        android:strokeColor="#1E88A8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- 壳口高光 -->
+    <path
+        android:fillColor="#1E88A8"
+        android:pathData="M51,50 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0" />
+</vector>
